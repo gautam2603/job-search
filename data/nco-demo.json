@@ -1,0 +1,124 @@
+[
+  {
+    "code": "NCO-7411",
+    "title": "Electrician",
+    "alt": [
+      "wireman",
+      "lineman",
+      "electrical technician"
+    ],
+    "hi": [
+      "बिजली मिस्त्री",
+      "इलेक्ट्रीशियन"
+    ]
+  },
+  {
+    "code": "NCO-7126",
+    "title": "Plumber",
+    "alt": [
+      "pipe fitter",
+      "sanitary mechanic"
+    ],
+    "hi": [
+      "प्लंबर",
+      "नलसाज़",
+      "नल मिस्त्री"
+    ]
+  },
+  {
+    "code": "NCO-2512",
+    "title": "Software Engineer",
+    "alt": [
+      "developer",
+      "programmer",
+      "software developer"
+    ],
+    "hi": [
+      "सॉफ़्टवेयर इंजीनियर",
+      "डेवलपर",
+      "प्रोग्रामर"
+    ]
+  },
+  {
+    "code": "NCO-7522",
+    "title": "Carpenter",
+    "alt": [
+      "woodworker",
+      "joiner"
+    ],
+    "hi": [
+      "बढ़ई"
+    ]
+  },
+  {
+    "code": "NCO-2341",
+    "title": "Teacher",
+    "alt": [
+      "school teacher",
+      "instructor",
+      "educator"
+    ],
+    "hi": [
+      "शिक्षक",
+      "टीचर"
+    ]
+  },
+  {
+    "code": "NCO-2221",
+    "title": "Nurse",
+    "alt": [
+      "registered nurse",
+      "staff nurse"
+    ],
+    "hi": [
+      "नर्स"
+    ]
+  },
+  {
+    "code": "NCO-6111",
+    "title": "Farmer",
+    "alt": [
+      "agricultural worker",
+      "cultivator"
+    ],
+    "hi": [
+      "किसान",
+      "खेती करने वाला"
+    ]
+  },
+  {
+    "code": "NCO-5223",
+    "title": "Shop Sales Assistant",
+    "alt": [
+      "salesperson",
+      "retail associate"
+    ],
+    "hi": [
+      "दुकान बिक्री सहायक",
+      "सेल्समैन"
+    ]
+  },
+  {
+    "code": "NCO-8332",
+    "title": "Heavy Truck Driver",
+    "alt": [
+      "lorry driver",
+      "truck operator"
+    ],
+    "hi": [
+      "ट्रक ड्राइवर"
+    ]
+  },
+  {
+    "code": "NCO-7233",
+    "title": "Automobile Mechanic",
+    "alt": [
+      "auto mechanic",
+      "vehicle technician"
+    ],
+    "hi": [
+      "ऑटोमोबाइल मेकैनिक",
+      "मेकैनिक"
+    ]
+  }
+]
